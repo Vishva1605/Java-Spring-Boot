@@ -17,8 +17,12 @@ public class AppConfig {
     public Vehicle car(){
         return new Car();
     }
-    @Bean
-    public Driver driver(Vehicle vehicle){
-        return new Driver(vehicle);
-    }
+//    @Bean
+//    public Driver driver(@Qualifier("car") Vehicle vehicle){
+//        return new Driver(vehicle);
+//    }
+@Bean
+public Driver driver(Vehicle vehicle){
+    return new Driver(vehicle);
+}
 }
